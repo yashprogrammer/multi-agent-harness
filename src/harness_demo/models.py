@@ -18,7 +18,7 @@ from langchain_core.outputs import ChatGeneration, ChatResult
 
 
 def get_model(name: str | None = None):
-    """MODEL=anthropic:claude-haiku-5-5, openai:<mini model>, or fake."""
+    """MODEL=groq:openai/gpt-oss-120b, anthropic:..., openai:..., or fake."""
     from .config import settings
     name = name or settings().model
     if name == "fake":

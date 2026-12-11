@@ -65,6 +65,7 @@ uv run --env-file .env streamlit run app.py
 ```
 
 For real answers, set one of these in `.env`:
+- `MODEL=groq:openai/gpt-oss-120b` with `GROQ_API_KEY`
 - `MODEL=anthropic:claude-haiku-5-5` with `ANTHROPIC_API_KEY`
 - `MODEL=openai:<your mini model>` with `OPENAI_API_KEY`
 
